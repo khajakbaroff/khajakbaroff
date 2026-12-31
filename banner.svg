@@ -23,8 +23,8 @@
   <rect width="1200" height="220" rx="16" fill="url(#glow1)"/>
   <rect width="1200" height="220" rx="16" fill="url(#glow2)"/>
   <rect x="0.5" y="0.5" width="1199" height="219" rx="15.5" stroke="#1E293B"/>
-  <rect x="80" y="168" width="140" height="4" rx="2" fill="url(#accent)"/>
+  <rect x="80" y="168" width="160" height="4" rx="2" fill="url(#accent)"/>
   <text x="80" y="96" fill="#F8FAFC" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="44" font-weight="700" letter-spacing="-0.5">Bekmurod Khajakbaroff</text>
-  <text x="80" y="138" fill="#94A3B8" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="20" font-weight="500">Software Developer  •  Web Platforms &amp; Windows Desktop Tools</text>
+  <text x="80" y="138" fill="#94A3B8" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="20" font-weight="500">AI &amp; Vibe Coding  •  Web Platforms &amp; Windows Desktop Tools</text>
   <text x="1120" y="176" text-anchor="end" fill="#38BDF8" font-family="Consolas, ui-monospace, monospace" font-size="15" font-weight="600">@khajakbaroff</text>
 </svg>
