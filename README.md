@@ -3,6 +3,7 @@
 </div>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/AI_%26_Vibe_Coding-Sun%27iy_Intellekt-8B5CF6?style=for-the-badge" alt="AI & Vibe Coding" />
   <img src="https://img.shields.io/badge/Focus-Full--Stack%20%26%20Desktop-0EA5E9?style=for-the-badge" alt="Focus" />
   <img src="https://img.shields.io/badge/Stack-Python%20%7C%20TypeScript%20%7C%20C%23%20.NET-1E293B?style=for-the-badge" alt="Stack" />
   <img src="https://img.shields.io/badge/Location-Uzbekistan-10B981?style=for-the-badge" alt="Location" />
@@ -12,17 +13,19 @@
 
 ### About Me
 
-Salom! I'm **Bekmurod Khajakbaroff** — a software developer focused on building practical web platforms, interactive design/print studios, and reliable Windows desktop utilities.
+Salom! I'm **Bekmurod Khajakbaroff** — a software developer & **AI / Vibe Coding** builder focused on shipping practical web platforms, interactive design/print studios, and reliable Windows desktop utilities at high speed.
 
-- Building full-stack web apps with **Python** & **TypeScript**
+- Building with **Artificial Intelligence (Sun'iy Intellekt)** & **Vibe Coding** workflows — turning ideas rapidly into production-ready tools
+- Developing full-stack web apps with **Python** & **TypeScript**
 - Engineering native Windows utilities & hardware automation tools with **C# / .NET**
-- Interested in clean UI/UX, system reliability, and developer tooling
+- Interested in AI-augmented engineering, clean UI/UX, and system reliability
 
 ---
 
 ### Tech Stack
 
 <p>
+  <img src="https://img.shields.io/badge/AI_%26_Vibe_Coding-8B5CF6?style=for-the-badge&logo=openai&logoColor=white" alt="AI & Vibe Coding" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="C#" />
