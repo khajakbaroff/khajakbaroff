@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:0EA5E9,100:6366F1&height=180&section=header&text=Bekmurod%20Khajakbaroff&fontSize=42&fontColor=F8FAFC&fontAlignY=38&desc=Software%20Developer%20%7C%20Web%20Platforms%20%26%20Windows%20Desktop%20Tools&descAlignY=62&descSize=16" width="100%" alt="Bekmurod Khajakbaroff Banner" />
+  <img src="./banner.svg" width="100%" alt="Bekmurod Khajakbaroff Banner" />
 </div>
 
 <p align="center">
@@ -42,12 +42,3 @@ Salom! I'm **Bekmurod Khajakbaroff** — a software developer focused on buildin
 | **[PrinterGuard](https://github.com/khajakbaroff/PrinterGuard)** | `C#` `.NET 4.8` `WinSpool` | Windows system-tray utility for continuous printer monitoring, Epson L3200 ESC/P2 head cleaning, CMYK anti-clog prevention, and Spooler recovery. |
 | **[PrintCraft Studio](https://github.com/khajakbaroff/printcraft-studio)** | `TypeScript` `Desktop/Web` | Universal print & editorial design studio for playing cards, booklets, coloring books, packaging boxes, and banners. |
 | **[Ochiq Dars Reyting](https://github.com/khajakbaroff/ochiq-dars-reyting)** | `Python` `Web Platform` | Open-lesson evaluation and rating platform built for educational institutions in Uzbekistan. |
-
----
-
-### GitHub Overview
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=khajakbaroff&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" height="170" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=khajakbaroff&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" height="170" alt="Top Languages" />
-</div>
